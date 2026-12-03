@@ -13,7 +13,24 @@ Skills that teach an AI agent how to run a Queek store: set it up, add products 
 | `bring-customers-back` | Message past customers by SMS or email, with the count and cost shown first |
 | `get-my-first-customers` | Get a store ready to sell, bring people in, then follow up |
 
-## Install
+## Install in Claude
+
+**Claude Code**
+
+```bash
+claude plugin marketplace add usequeek/skills
+claude plugin install queek-os@queek
+```
+
+**claude.ai, Claude Desktop and Cowork**: open Customize > Plugins > Add > Add marketplace, enter `usequeek/skills`, then open Queek OS and select Add. Connect Queek OS on the plugin's Connectors tab.
+
+**If Plugins is not available on your plan**: download the repository ZIP, unzip it, zip one folder from `skills/`, and upload it at Customize > Skills (turn on code execution first). Add the Queek OS connector separately (https://mcp.usequeek.com/merchant/).
+
+The `queek-os` plugin carries every skill in the table above and the Queek OS connector.
+
+Updates: in Claude Code run `claude plugin marketplace update queek`, then `claude plugin update queek-os@queek`, or turn on auto-update for queek in /plugin > Marketplaces. On claude.ai, select Check for updates or turn on Sync automatically.
+
+## Install with npx
 
 ```bash
 npx skills add usequeek/skills

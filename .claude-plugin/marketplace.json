@@ -1,0 +1,15 @@
+{
+  "name": "queek",
+  "owner": {
+    "name": "Queek",
+    "url": "https://usequeek.com"
+  },
+  "description": "Skills and the Queek OS connector for running a Queek store.",
+  "plugins": [
+    {
+      "name": "queek-os",
+      "source": "./",
+      "description": "Run a Queek store from Claude: merchant skills plus the Queek OS connector."
+    }
+  ]
+}

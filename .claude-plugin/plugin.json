@@ -1,0 +1,14 @@
+{
+  "name": "queek-os",
+  "displayName": "Queek OS",
+  "description": "Run a Queek store from Claude: merchant skills plus the Queek OS connector.",
+  "author": {
+    "name": "Queek",
+    "url": "https://usequeek.com"
+  },
+  "homepage": "https://docs.usequeek.com/docs/queek-os",
+  "repository": "https://github.com/usequeek/skills",
+  "license": "MIT",
+  "privacyPolicyUrl": "https://usequeek.com/privacy/ai-connectors",
+  "keywords": ["commerce", "storefront", "merchant"]
+}
