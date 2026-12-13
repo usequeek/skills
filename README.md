@@ -1,10 +1,11 @@
 # Queek skills
 
-Skills that teach an AI agent how to run a Queek store: set it up, add products from photos, improve listings, run a sale, build pages, check the day, bring customers back and win the first ones.
+Skills that teach an AI agent how to run a Queek store: set it up, move an existing website over, add products from photos, improve listings, run a sale, build pages, check the day, bring customers back and win the first ones.
 
 | Skill | Use it to |
 | --- | --- |
 | `set-up-my-store` | Take a store from empty to a verified storefront |
+| `move-my-website-to-queek` | Bring your own existing site over: its look, brand, products, collections, pages and search settings, with products and pages as drafts |
 | `add-products-from-photos` | Turn product photos into unpublished draft products |
 | `improve-my-listings` | Strengthen photos, descriptions and search visibility, one approved change at a time |
 | `run-a-sale` | Build a sale from a coupon, a collection and a homepage banner |
