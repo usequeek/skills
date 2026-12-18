@@ -10,6 +10,7 @@ Skills that teach an AI agent how to run a Queek store: set it up, move an exist
 | `improve-my-listings` | Strengthen photos, descriptions and search visibility, one approved change at a time |
 | `run-a-sale` | Build a sale from a coupon, a collection and a homepage banner |
 | `build-my-website` | Edit pages, sections, theme, blog posts and search settings |
+| `edit-theme-code` | Write the store's own theme files (a landing page template, sections, its own CSS) as a draft, published only on your confirmation |
 | `daily-store-check` | Get a short read-only summary of sales, orders and store health |
 | `bring-customers-back` | Message past customers by SMS or email, with the count and cost shown first |
 | `get-my-first-customers` | Get a store ready to sell, bring people in, then follow up |
